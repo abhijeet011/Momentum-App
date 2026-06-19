@@ -1,0 +1,33 @@
+/* Compound — Elevation, shadows & motion tokens
+ * Dark UI: shadows are deep + low-opacity; elevation reads mostly
+ * through surface lightness + a hairline top highlight. The accent
+ * green can cast a soft focus "glow" on primary actions and the timer. */
+
+:root {
+  /* ---- Shadows (dark-tuned, cool black) ---- */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.40);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.50);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.58);
+  --shadow-pop: 0 20px 60px rgba(0, 0, 0, 0.65); /* popup / dialog */
+
+  /* Inset hairline that gives surfaces a lit top edge */
+  --highlight-top: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  /* Accent glows */
+  --glow-accent: 0 0 0 1px var(--line-accent), 0 6px 24px var(--accent-glow);
+  --glow-accent-sm: 0 4px 16px var(--accent-glow);
+
+  /* Focus ring (keyboard) */
+  --ring: 0 0 0 3px var(--focus-ring);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+  --dur-slower: 520ms;
+}

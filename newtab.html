@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>New tab</title>
+<link rel="stylesheet" href="compound.css" />
+<link rel="stylesheet" href="newtab.css" />
+</head>
+<body>
+  <div id="scene"></div>
+  <div id="grain"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="ringGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#169B5C" />
+        <stop offset="0.55" stop-color="#34DE89" />
+        <stop offset="1" stop-color="#74EEB0" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="stage">
+    <!-- top -->
+    <div class="nt-top">
+      <div class="nt-weather" id="weather"></div>
+      <div class="nt-topright">
+        <button class="glass-btn" id="streakBtn" title="Focus streak"></button>
+        <button class="glass-btn icon-only" id="sceneBtn" title="Change background" aria-label="Change background"></button>
+        <button class="glass-btn icon-only" id="settingsBtn" title="Settings" aria-label="Settings"></button>
+      </div>
+    </div>
+
+    <!-- search -->
+    <div class="nt-search">
+      <form id="searchForm" class="frost" autocomplete="off">
+        <span class="glass" id="searchGlass"></span>
+        <input id="searchInput" type="text" placeholder="Search the web, or type a URL" aria-label="Search" />
+        <button type="button" class="engine" id="engineBtn" title="Switch search engine"></button>
+        <button type="submit" class="go" id="searchGo" aria-label="Search"></button>
+      </form>
+    </div>
+
+    <!-- center -->
+    <div class="nt-center fade-up">
+      <div class="nt-clock" id="clock">12:00</div>
+      <div class="nt-greet" id="greeting"></div>
+      <div class="nt-focus" id="focusArea"></div>
+    </div>
+
+    <!-- bottom -->
+    <div class="nt-bottom">
+      <!-- to-do widget -->
+      <div class="widget">
+        <div class="panel left frost" id="todoPanel">
+          <div class="panel-head">
+            <span class="ttl" id="todoTtl"></span>
+            <span class="meta" id="todoCount">0/0</span>
+          </div>
+          <div class="plan-list" id="planList"></div>
+          <div class="plan-add">
+            <label class="field"><input id="planInput" type="text" placeholder="Add a to-do…" /></label>
+            <button class="icon-btn accent" id="planAdd" title="Add" aria-label="Add"></button>
+          </div>
+        </div>
+        <button class="glass-btn" id="todoBtn"></button>
+      </div>
+
+      <!-- quote -->
+      <div class="nt-quote" id="quote">
+        <div class="q"></div>
+        <div class="who"></div>
+      </div>
+
+      <!-- focus + blocking widget -->
+      <div class="widget">
+        <div class="panel right frost" id="focusPanel">
+          <div class="panel-head">
+            <span class="ttl" id="focusTtl"></span>
+          </div>
+          <div class="focus-stats" id="focusStats"></div>
+
+          <div class="panel-divider"></div>
+
+          <div class="block-head">
+            <span class="lbl" id="blockLbl"></span>
+            <button class="switch on" id="blockSwitch" role="switch" aria-checked="true" aria-label="Block list"><span class="knob"></span></button>
+          </div>
+          <div class="tags" id="blockTags"></div>
+          <div class="add-site">
+            <label class="field"><input id="siteInput" type="text" placeholder="Add a site to block…" /></label>
+            <button class="icon-btn accent" id="siteAdd" title="Add" aria-label="Add"></button>
+          </div>
+        </div>
+        <button class="glass-btn" id="focusBtn"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- wasted-time confirm -->
+  <div class="modal-scrim" id="confirmScrim">
+    <div class="modal" id="confirmModal"></div>
+  </div>
+
+  <script src="newtab.js"></script>
+</body>
+</html>

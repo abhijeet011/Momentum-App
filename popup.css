@@ -1,0 +1,24 @@
+/* Compound popup — reuses tokens from compound.css + newtab component classes */
+body { margin: 0; width: 360px; background: var(--bg-app); }
+.pop { display: flex; flex-direction: column; }
+.pop-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid var(--border-subtle); }
+.pop-head .brand { display: flex; align-items: center; gap: 9px; }
+.pop-head .brand img { width: 24px; height: 24px; }
+.pop-head .brand .wm { font-family: var(--font-display); font-size: 16px; font-weight: 600; letter-spacing: -0.02em; }
+.pop-head .right { display: flex; align-items: center; gap: 6px; }
+.pop-body { padding: 4px 16px 16px; }
+.pop-focus { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 22px 0 6px; }
+.pop-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0 14px; }
+.pop-link { margin-top: 14px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px; background: none; border: none; color: var(--text-muted); font-size: var(--text-sm); font-weight: 500; cursor: pointer; padding: 6px; font-family: var(--font-body); }
+.pop-link:hover { color: var(--text-secondary); }
+.ring-wrap.sm { width: 150px; height: 150px; }
+.ring-wrap.sm svg { transform: rotate(-90deg); }
+.ring-wrap.md { width: 180px; height: 180px; }
+.ring-wrap.md svg { transform: rotate(-90deg); }
+.ring-wrap.md .ring-center .val { font-size: 40px; }
+.pop-study {
+  display: flex; align-items: center; gap: 6px;
+  padding: 10px 0 16px; font-size: var(--text-sm); color: var(--text-muted);
+}
+.pop-study .ps-val { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-weight: 600; color: var(--accent-400); }
+.pop-study .ps-dot { color: var(--text-disabled); }

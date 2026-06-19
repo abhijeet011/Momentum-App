@@ -1,0 +1,75 @@
+/* Compound — Color tokens
+ * Deep-ink dark UI with a single vivid focus-green accent.
+ * Base scale = cool neutral inks; semantic aliases map domain meaning
+ * (productive/focus = accent green, distraction = amber/red). */
+
+:root {
+  /* ---- Ink scale (backgrounds, surfaces, lines) ---- */
+  --ink-950: #080A0E; /* deepest — overlay scrim base */
+  --ink-900: #0B0E13; /* app canvas */
+  --ink-850: #0F131A; /* page background */
+  --ink-800: #141923; /* base surface / card */
+  --ink-700: #1A2029; /* raised surface */
+  --ink-600: #222A35; /* elevated / hover surface */
+  --ink-500: #2D3742; /* pressed surface / strong fill */
+  --ink-400: #3A4654; /* hairline-strong / divider */
+
+  /* ---- Foreground / text ---- */
+  --fg-1: #F3F6FB;    /* primary text, headings */
+  --fg-2: #B4BECC;    /* secondary text, labels */
+  --fg-3: #7C8696;    /* tertiary, captions, placeholders */
+  --fg-4: #4E5868;    /* disabled, faint */
+
+  /* ---- Accent: focus green ---- */
+  --accent-300: #74EEB0;
+  --accent-400: #54E69C; /* hover (lighter) */
+  --accent-500: #34DE89; /* base accent */
+  --accent-600: #22C475; /* pressed (darker) */
+  --accent-700: #169B5C; /* deep, on light tints */
+  --accent-ink: #052417; /* text/icon sitting on accent fills */
+  --accent-soft: rgba(52, 222, 137, 0.12);  /* tint surface */
+  --accent-softer: rgba(52, 222, 137, 0.06);
+  --accent-glow: rgba(52, 222, 137, 0.35);   /* focus glow */
+
+  /* ---- Semantic hues ---- */
+  --warn-500: #F5A524;  /* drifting / over budget */
+  --warn-soft: rgba(245, 165, 36, 0.13);
+  --danger-500: #FF5C6C; /* distraction / blocked */
+  --danger-soft: rgba(255, 92, 108, 0.13);
+  --info-500: #5B9DFF;   /* neutral / informational */
+  --info-soft: rgba(91, 157, 255, 0.13);
+
+  /* ---- Lines & borders ---- */
+  --line: rgba(255, 255, 255, 0.07);
+  --line-strong: rgba(255, 255, 255, 0.13);
+  --line-accent: rgba(52, 222, 137, 0.45);
+
+  /* ---- Semantic aliases (use these in components) ---- */
+  --bg-app: var(--ink-900);
+  --bg-page: var(--ink-850);
+  --surface-card: var(--ink-800);
+  --surface-raised: var(--ink-700);
+  --surface-hover: var(--ink-600);
+  --surface-pressed: var(--ink-500);
+
+  --text-primary: var(--fg-1);
+  --text-secondary: var(--fg-2);
+  --text-muted: var(--fg-3);
+  --text-disabled: var(--fg-4);
+  --text-on-accent: var(--accent-ink);
+
+  --border-subtle: var(--line);
+  --border-strong: var(--line-strong);
+  --border-focus: var(--accent-500);
+
+  --focus-ring: var(--accent-glow);
+
+  /* Domain semantics */
+  --productive: var(--accent-500);
+  --productive-soft: var(--accent-soft);
+  --distraction: var(--danger-500);
+  --distraction-soft: var(--danger-soft);
+  --drifting: var(--warn-500);
+  --drifting-soft: var(--warn-soft);
+  --neutral-time: var(--info-500);
+}

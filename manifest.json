@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Compound — Invest your hours",
+  "version": "0.1.0",
+  "description": "Turn every new tab into a focus command center. Block distractions, run focus sessions, plan your day, and search the web.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Open a new Compound tab",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["tabs", "storage", "notifications", "alarms"],
+  "content_scripts": [{
+    "matches": ["*://*/*"],
+    "js": ["blocker.js"],
+    "run_at": "document_start",
+    "all_frames": false
+  }],
+  "web_accessible_resources": [{
+    "resources": ["blocked.html"],
+    "matches": ["*://*/*"]
+  }]
+}

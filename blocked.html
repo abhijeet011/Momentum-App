@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Blocked — Compound</title>
+<link rel="stylesheet" href="compound.css" />
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    background: var(--ink-950); color: var(--text-primary);
+  }
+  .card {
+    text-align: center; padding: 40px 36px; max-width: 380px;
+    background: var(--surface-card); border: 1px solid var(--border-subtle);
+    border-radius: 20px; box-shadow: var(--shadow-pop);
+  }
+  .shield {
+    width: 56px; height: 56px; border-radius: 16px;
+    background: var(--accent-soft); border: 1px solid var(--line-accent);
+    display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;
+    color: var(--accent-400);
+  }
+  h1 { font-family: var(--font-display); font-size: 22px; font-weight: 700; margin: 0 0 6px; }
+  .site { font-family: var(--font-mono); font-size: 14px; color: var(--accent-400); margin-bottom: 12px; }
+  p { font-size: 14px; color: var(--text-muted); line-height: 1.55; margin: 0 0 28px; }
+  .actions { display: flex; gap: 10px; }
+  button {
+    flex: 1; height: 40px; border-radius: 10px; border: none; cursor: pointer;
+    font-family: var(--font-body); font-size: 14px; font-weight: 500;
+    transition: opacity 0.15s;
+  }
+  button:hover { opacity: 0.85; }
+  .btn-back { background: var(--surface-raised); color: var(--text-primary); border: 1px solid var(--border-strong); }
+  .btn-nt   { background: var(--accent-500); color: var(--accent-ink); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="shield">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+      </svg>
+    </div>
+    <h1>Site blocked</h1>
+    <div class="site" id="siteLabel"></div>
+    <p>You added this site to your Compound block list to stay focused. Come back when your session is done.</p>
+    <div class="actions">
+      <button class="btn-back" onclick="history.length > 1 ? history.back() : window.close()">Go back</button>
+      <button class="btn-nt" onclick="chrome.tabs.create({})">New tab</button>
+    </div>
+  </div>
+  <script>
+    const site = new URLSearchParams(location.search).get("site") || "this site";
+    document.getElementById("siteLabel").textContent = site;
+  </script>
+</body>
+</html>

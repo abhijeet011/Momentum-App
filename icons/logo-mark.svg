@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Compound">
+  <defs>
+    <linearGradient id="cmp-grad" x1="8" y1="40" x2="40" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#169B5C"></stop>
+      <stop offset="0.55" stop-color="#34DE89"></stop>
+      <stop offset="1" stop-color="#74EEB0"></stop>
+    </linearGradient>
+  </defs>
+
+  <circle cx="24" cy="24" r="16" stroke="url(#cmp-grad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="76.4 100.5" transform="rotate(-90 24 24)"></circle>
+  <circle cx="24" cy="8" r="3.6" fill="#74EEB0"></circle>
+</svg>

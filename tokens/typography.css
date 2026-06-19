@@ -1,0 +1,44 @@
+/* Compound — Typography tokens
+ * Display/UI: Space Grotesk (distinctive geometric grotesque)
+ * Body/UI text: Hanken Grotesk (high legibility at small sizes)
+ * Numerals/timers/data: JetBrains Mono (tabular, calm)
+ *
+ * NOTE: fonts are loaded from Google Fonts in fonts.css. Swap in
+ * self-hosted woff2 files there for production / offline use. */
+
+:root {
+  /* ---- Families ---- */
+  --font-display: "Space Grotesk", "Hanken Grotesk", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* ---- Type scale (px → rem, 16px base) ---- */
+  --text-display: 2.75rem;  /* 44 — new-tab hero clock / big stat */
+  --text-h1: 2rem;          /* 32 */
+  --text-h2: 1.5rem;        /* 24 */
+  --text-h3: 1.25rem;       /* 20 */
+  --text-title: 1.0625rem;  /* 17 — card titles */
+  --text-body: 0.9375rem;   /* 15 — default UI body */
+  --text-sm: 0.8125rem;     /* 13 — secondary / controls */
+  --text-xs: 0.75rem;       /* 12 — captions, meta */
+  --text-micro: 0.6875rem;  /* 11 — overline labels */
+
+  /* ---- Weights ---- */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---- Line heights ---- */
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* ---- Letter spacing ---- */
+  --tracking-tight: -0.02em;   /* display headings */
+  --tracking-snug: -0.01em;    /* headings */
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  --tracking-overline: 0.14em; /* uppercase overlines */
+}

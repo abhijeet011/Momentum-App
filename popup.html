@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Compound</title>
+<link rel="stylesheet" href="compound.css" />
+<link rel="stylesheet" href="newtab.css" />
+<link rel="stylesheet" href="timer.css" />
+<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="ringGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#169B5C" />
+        <stop offset="0.55" stop-color="#34DE89" />
+        <stop offset="1" stop-color="#74EEB0" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="pop">
+    <header class="pop-head">
+      <div class="brand">
+        <img src="icons/logo-mark.svg" alt="" />
+        <span class="wm">Compound</span>
+      </div>
+      <div class="right">
+        <span class="badge productive" id="streakBadge"></span>
+        <button class="icon-btn" id="settingsBtn" title="Settings" aria-label="Settings"></button>
+      </div>
+    </header>
+
+    <div class="pop-body">
+      <div class="pop-focus" id="focusCard">
+        <div class="ring-wrap md">
+          <svg width="180" height="180" viewBox="0 0 180 180">
+            <circle class="ring-track" cx="90" cy="90" r="76" fill="none" stroke-width="10" />
+            <circle class="ring-arc" id="ringArc" cx="90" cy="90" r="76" fill="none" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 477.5" />
+          </svg>
+          <div class="ring-center">
+            <span class="val" id="ringVal">--:--</span>
+            <span class="lbl" id="ringLbl">ready</span>
+          </div>
+        </div>
+        <div id="focusControls" style="width:100%"></div>
+      </div>
+
+      <div class="pop-study">
+        <span class="ps-val" id="studiedToday">0m</span>
+        <span class="ps-sep">studied today</span>
+        <span class="ps-dot">·</span>
+        <span class="ps-val" id="sessionsToday">0</span>
+        <span class="ps-sep">sessions</span>
+      </div>
+
+      <div class="card card-pad-sm gap-card">
+        <div class="row-between">
+          <span style="display:inline-flex;align-items:center;gap:7px;font-size:var(--text-sm);font-weight:600;color:var(--fg-1)" id="blockLabel"></span>
+          <button class="switch on" id="blockSwitch" role="switch" aria-checked="true" aria-label="Block list"><span class="knob"></span></button>
+        </div>
+        <div class="tags" id="blockTags"></div>
+      </div>
+
+      <button class="pop-link" id="openDash"></button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
